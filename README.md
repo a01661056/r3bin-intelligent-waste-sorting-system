@@ -1,4 +1,4 @@
-# R3Bin — Intelligent Waste Sorting System
+# R3Bin - Intelligent Waste Sorting System
 
 A physical waste-sorting prototype that combines ATmega16 control, local image classification on a Raspberry Pi 5, and a motorized six-compartment sorter.
 
@@ -131,8 +131,8 @@ The tested prototype handles one item at a time. The reported object envelope wa
 
 ## Team and Attribution
 
-- **Ricardo Morán Ávila** — Mechanical design and 3D modeling, UART protocol design and integration, servo sequencing, sorting-disk homing logic, system integration, and co-development of the ATmega16 and Raspberry Pi software.
-- **Joaquín Ruenes Hernández** — Electronics soldering and co-development of the ATmega16 and Raspberry Pi software.
-- **Rafael Tello Arenas** — Trained the classification model and coordinated camera setup and image collection for the dataset.
+- **Ricardo Morán Ávila** - Mechanical design and 3D modeling, UART protocol design and integration, servo sequencing, sorting-disk homing logic, system integration, and co-development of the ATmega16 and Raspberry Pi software.
+- **Joaquín Ruenes Hernández** - Electronics soldering and co-development of the ATmega16 and Raspberry Pi software.
+- **Rafael Tello Arenas** - Trained the classification model and coordinated camera setup and image collection for the dataset.
 
 The team integrated and demonstrated the full system.
