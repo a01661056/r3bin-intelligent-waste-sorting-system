@@ -21,9 +21,10 @@ R3Bin classifies one object at a time. An ultrasonic hand trigger starts the sel
 
 ## My Contributions
 
-- Implemented ATmega16 firmware, mode logic, ADC-based mode selection, LCD and LED feedback, and EEPROM-backed counts and game high scores.
-- Worked on the UART protocol and integrated the Raspberry Pi vision service with the controller. The team's vision subsystem included the trained model, camera, and inference pipeline.
-- Implemented or integrated PCA9685 servo control over TWI and stepper positioning with a homing switch. Calibrated actuator motion and helped test the assembled system.
+- Designed the mechanical assembly and 3D models, including the enclosure and sorting mechanisms.
+- Co-developed the ATmega16 firmware and Raspberry Pi software for camera capture and local inference.
+- Designed and integrated the UART protocol that coordinates capture requests and classification results between the ATmega16 and Raspberry Pi.
+- Designed the servo sequencing and homing-switch logic for indexing the sorting disk, calibrated actuator motion, and integrated the electronics, firmware, and mechanics.
 
 ## System Architecture
 
@@ -128,4 +129,8 @@ The tested prototype handles one item at a time. The reported object envelope wa
 
 ## Team and Attribution
 
-Developed by Ricardo Morán Ávila, Joaquín Ruenes Hernández, and Rafael Tello Arenas. The team shared design, fabrication, assembly, testing, documentation, and demonstration. The individual work above describes Ricardo Morán Ávila's documented contribution.
+- **Ricardo Morán Ávila** — Mechanical design and 3D modeling, UART protocol design and integration, servo sequencing, sorting-disk homing logic, system integration, and co-development of the ATmega16 and Raspberry Pi software.
+- **Joaquín Ruenes Hernández** — Electronics soldering and co-development of the ATmega16 and Raspberry Pi software.
+- **Rafael Tello Arenas** — Trained the classification model and coordinated camera setup and image collection for the dataset.
+
+The team integrated and demonstrated the full system.
