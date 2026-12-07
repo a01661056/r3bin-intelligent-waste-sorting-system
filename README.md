@@ -2,7 +2,9 @@
 
 A physical waste-sorting prototype that combines ATmega16 control, local image classification on a Raspberry Pi 5, and a motorized six-compartment sorter.
 
-![Assembled R3Bin prototype with its inlet and control panel](assets/complete-physical-prototype.jpg)
+<p align="center">
+  <img src="assets/complete-physical-prototype-three-quarter.png" width="420" alt="Three-quarter view of the assembled R3Bin prototype showing the inlet, control panel, and collection bucket">
+</p>
 
 [Watch on YouTube](https://youtu.be/eC5EfTwEhFM) · [Final Project Presentation (Spanish)](media/R3Bin_Final_Presentation.pdf)
 
